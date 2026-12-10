@@ -55,7 +55,7 @@ rust.version = "nightly-2026-10-17"
 
 "aqua:jqlang/jq" = "1.8.2"
 "github:mikefarah/yq" = "4.54.1"
-"aqua:BurntSushi/ripgrep" = "15.2.0"
+"aqua:BurntSushi/ripgrep" = "16.0.0"
 "aqua:aquasecurity/trivy" = "0.76.0"
 "aqua:google/yamlfmt" = "0.21.0"
 "aqua:koalaman/shellcheck" = "0.11.0"
