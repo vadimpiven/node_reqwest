@@ -89,7 +89,7 @@ futures = { version = "0.3.34" }
 futures-util = { version = "0.3.34" }
 indoc = { version = "2.0.8" }
 meta = { path = "packages/meta", version = "0.0.0" }
-mimalloc = { version = "0.1.52" }
+mimalloc = { version = "3.0.0" }
 neon = { version = "1.1.2", features = ["napi-8", "tokio"] }
 neon-build = { version = "0.10.1" }
 nrcore = { path = "packages/core", version = "0.0.0" }
