@@ -11,7 +11,7 @@ runs:
   using: "composite"
   steps:
     - name: "Install latest Node.js"
-      uses: "actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1" # v7.1.0
+      uses: "actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce" # v7.2.0
       with:
         node-version: "latest"
         check-latest: true
@@ -40,14 +40,14 @@ runs:
         EOF
     - name: "Upload coverage reports to Codecov"
       if: "steps.expand.outputs.coverage != ''"
-      uses: "codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5" # v7.1.1
+      uses: "codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32" # v7.2.0
       with:
         use_oidc: true
         report_type: "coverage"
         files: "${{ steps.expand.outputs.coverage }}"
     - name: "Upload test results to Codecov"
       if: "steps.expand.outputs.reports != ''"
-      uses: "codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5" # v7.1.1
+      uses: "codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32" # v7.2.0
       with:
         use_oidc: true
         report_type: "test_results"
